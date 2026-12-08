@@ -1,0 +1,55 @@
+
+# ==========================================
+# Ghostty - macOS - Everforest Hard
+# ==========================================
+
+# Font
+font-family = JetBrainsMono Nerd Font Mono
+font-size = 12
+font-thicken = true
+
+# Everforest Hard
+background = #272e33
+foreground = #d3c6aa
+cursor-color = #d3c6aa
+selection-background = #4f5b58
+selection-foreground = #d3c6aa
+
+# Transparency
+background-opacity = 0.97
+
+# Window
+window-theme = dark
+window-padding-x = 10
+window-padding-y = 10
+window-decoration = auto
+
+# Cursor
+cursor-style = block
+cursor-style-blink = false
+mouse-hide-while-typing = true
+
+# macOS keyboard behavior
+# Left Option behaves like Alt (needed for tmux M-arrow pane bindings).
+# Right Option remains available for special characters.
+macos-option-as-alt = left
+
+# Shell
+shell-integration = detect
+shell-integration-features = cursor,sudo,title
+
+# Scrollback
+scrollback-limit = 10000
+scrollbar = never
+
+# Clipboard
+clipboard-trim-trailing-spaces = true
+
+# Window behavior
+window-inherit-font-size = true
+split-inherit-working-directory = true
+confirm-close-surface = true
+
+# Performance
+window-vsync = true
+
